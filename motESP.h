@@ -1,4 +1,4 @@
-#include <Arduino.h>
+
 
 #ifndef motESP
 #define motESP
@@ -25,6 +25,6 @@ public:
 	void moverPWM(char dir);
 	void alto();
 	void seleccionarVelocidad(int valor);
-	void mover_for(int tiempo_ms);
+	void mover_for(int tiempo_ms, char direccion);
 };
 #endif

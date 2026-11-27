@@ -73,20 +73,20 @@ void motesp::seleccionarVelocidad(int valor){
 }
 
 void motesp::mover_for(int tiempo_ms, char direccion){
-	switch direccion{
-		case "F":
+	switch (direccion) {
+		case 'F':
 			digitalWrite( en,1);
 			digitalWrite(co1,1);
 			digitalWrite(co2,0);
 		break;
 
-		case "B":
+		case 'B':
 			digitalWrite( en,1);
 			digitalWrite(co1,0);
 			digitalWrite(co2,1);
 		break;
 
-		case "S":
+		case 'S':
 			digitalWrite( en,0);
 			digitalWrite(co1,0);
 			digitalWrite(co2,0);
